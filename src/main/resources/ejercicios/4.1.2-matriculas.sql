@@ -1,0 +1,14 @@
+-- Ejercicio 4.1.2. Las matrículas, cada dato en un solo sitio.
+--
+-- Esta es la tabla de partida, con todo junto y los datos repetidos:
+--
+--   alumno     | email                  | asignatura            | codigo | profesor    | nota
+--   Ana Ruiz   | ana.ruiz@example.org   | Programación Avanzada | 22354  | Lluís Serra | 8.5
+--   Ana Ruiz   | ana.ruiz@example.org   | Redes de Ordenadores  | 22356  | Marta Pons  | 6.0
+--   Pau Ferrer | pau.ferrer@example.org | Programación Avanzada | 22354  | Lluís Serra | 5.5
+--   Joan Vidal | joan.vidal@example.org | Redes de Ordenadores  | 22356  | Marta Pons  | 7.0
+--
+-- Escribe aquí los CREATE TABLE de alumnos, asignaturas y matriculas y, después, los INSERT
+-- que guardan en ellas esos mismos datos. Se ejecuta sobre una base de datos vacía.
+
+-- TODO 4.1.2
